@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cassey's personal portfolio — IT, creative web design, and student projects.">
+  <meta name="theme-color" content="#fff8f7">
+  <title>Cassey • Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    .site-header { position: sticky; top: 0; z-index: 1000; }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✿</span> cassey<span>.</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </div>
+      <a class="nav-contact button outline" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Hello, nice to meet you!</p>
+        <h1>Hi, I'm <em>Cassey.</em><br>Creating with<br>code &amp; heart<span class="dot">.</span></h1>
+        <p class="hero-description">I'm an IT student who enjoys building simple, thoughtful websites and learning new things through technology.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/janncasseyjasmin01-hash" data-github-profile target="_blank" rel="noopener noreferrer">My GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="small-heart" aria-hidden="true">♡</span> Learning, creating, and growing every day.</div>
+      </div>
+      <div class="hero-art">
+        <div class="portrait-panel">
+          <span class="art-sparkle sparkle-one" aria-hidden="true">✧</span><span class="art-sparkle sparkle-two" aria-hidden="true">✦</span>
+          <span class="art-flower" aria-hidden="true">✿</span>
+          <div class="portrait-frame">
+            <div class="portrait-initials" aria-hidden="true">CS</div>
+            <img id="profile-photo" class="profile-photo" alt="Cassey's profile photo" hidden>
+          </div>
+          <div class="portrait-caption"><span>Made with love</span><span aria-hidden="true">♡</span></div>
+        </div>
+        <div class="floating-note"><span aria-hidden="true">✿</span> <div><strong>IT student</strong><small>Creative mind, curious heart</small></div></div>
+      </div>
+    </section>
+
+    <section class="about section-band" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curious by nature.<br><em>Creative by heart.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm Cassey, an Information Technology student. I like exploring web development, designing user-friendly interfaces, and working on projects that solve everyday problems.</p>
+          <p>I'm currently building my skills one project at a time. I believe learning is a journey, and every little step is worth celebrating.</p>
+          <div class="about-tags"><span>✿ Web design</span><span>✦ Always learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="skills">
+      <div class="section-head"><div><p class="eyebrow">MY TOOLKIT</p><h2>Skills I'm <em>building.</em></h2></div><p>What I enjoy working with.</p></div>
+      <div class="skill-grid">
+        <article class="skill"><span class="skill-symbol html">&lt;/&gt;</span><h3>HTML</h3><p>Structuring web pages</p></article>
+        <article class="skill"><span class="skill-symbol css">#</span><h3>CSS</h3><p>Layouts and styling</p></article>
+        <article class="skill"><span class="skill-symbol js">JS</span><h3>JavaScript</h3><p>Interactive experiences</p></article>
+        <article class="skill"><span class="skill-symbol git">↗</span><h3>Git &amp; GitHub</h3><p>Version control</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">THINGS I'VE WORKED ON</p><h2>Featured <em>projects.</em></h2></div><p>Exploring ideas through design and technology.</p></div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-visual activity-visual" aria-hidden="true">
+              <div class="activity-window">
+                <div class="mini-top"><i></i><i></i><i></i></div>
+                <div class="activity-window-body">
+                  <span class="activity-code-symbol">&lt;/&gt;</span>
+                  <strong>activity-</strong>
+                  <span class="activity-repo-label">GitHub repository</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Coding activity</p>
+              <h3>My Coding Activity</h3>
+              <p>Explore my coding work and practice activities through my GitHub repository.</p>
+              <div class="tag-list"><span>Source code</span><span>GitHub</span></div>
+              <a class="text-link" href="https://github.com/janncasseyjasmin01-hash/activity-" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual barangay-visual" aria-hidden="true"><div class="mini-window"><div class="mini-top"><i></i><i></i><i></i></div><div class="mini-content"><div class="mini-sidebar"><b>BarangayHub</b><span></span><span></span><span></span></div><div class="mini-main"><b>Resident records</b><div class="mini-stats"><i></i><i></i><i></i></div><div class="mini-table"></div></div></div></div></div>
+            <div class="project-info"><p class="project-type">Academic project</p><h3>BarangayHub</h3><p>A centralized resident information and document request system for barangay offices.</p><div class="tag-list"><span>Web system</span><span>Database</span></div><a class="text-link" href="https://barangayhub.netlify.app/" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual makeup-visual" aria-hidden="true"><div class="mini-window makeup-window"><div class="mini-top"><i></i><i></i><i></i></div><div class="makeup-content"><strong>My Favorite Makeup</strong><div class="makeup-tiles"><i><span>♡</span></i><i><span>✦</span></i><i><span>✿</span></i></div><div class="makeup-lines"></div></div></div></div>
+            <div class="project-info"><p class="project-type">Web design practice</p><h3>My Favorite Makeup</h3><p>A simple, pink-themed web page showcasing favorite makeup items using HTML and CSS.</p><div class="tag-list"><span>HTML</span><span>CSS</span></div><a class="text-link" href="favorite-makeup/">View project <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section github-section" id="github">
+      <div class="section-head"><div><p class="eyebrow">MY CODE COLLECTION</p><h2>Latest on <em>GitHub.</em></h2></div><a class="button outline" href="https://github.com/janncasseyjasmin01-hash?tab=repositories" data-github-repos target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
+      <div class="github-bar"><div><strong>@<span data-github-name>janncasseyjasmin01-hash</span></strong><span class="github-status" id="github-status" role="status">Loading public repositories…</span></div><button class="refresh" id="refresh-repos" type="button">↻ Refresh</button></div>
+      <div class="repo-grid" id="repo-grid" aria-busy="true"></div>
+      <noscript><p class="status-box">Enable JavaScript to load repositories, or open my GitHub profile above.</p></noscript>
+    </section>
+
+    <section class="wrap contact" id="contact">
+      <div class="contact-panel">
+        <span class="contact-flower" aria-hidden="true">✿</span>
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Good things grow<br><em>together.</em></h2>
+        <p>Want to see what I'm working on or get to know me better? Let's stay connected.</p>
+        <div class="social-links" aria-label="Social media profiles">
+          <a class="social-link" href="https://www.facebook.com/kisyot0/" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon facebook-icon" aria-hidden="true">f</span>
+            <span class="social-label">Facebook <small>@kisyot0</small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/yessac01/" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon instagram-icon" aria-hidden="true"><i></i></span>
+            <span class="social-label">Instagram <small>@yessac01</small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="social-link" href="https://github.com/janncasseyjasmin01-hash" data-github-profile target="_blank" rel="noopener noreferrer">
+            <span class="social-icon github-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="social-label">GitHub <small>@<span data-github-name>janncasseyjasmin01-hash</span></small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✿</span> cassey<span>.</span></a><p>© <span id="year">2026</span> Cassey. Made with love ♡</p><a class="text-link" href="#home">Back to top ↑</a></footer>
+</body>
+</html>
